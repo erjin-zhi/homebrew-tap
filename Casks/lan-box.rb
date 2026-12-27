@@ -1,8 +1,9 @@
 cask "lan-box" do
-  version "1.1.0"
-  sha256 "c2b72555a9919cbd32ee0a125e9e50c6b0e2c19d5280917596ff112a1688160f"
+  version "1.1.1"
+  sha256 "5ecf4cbfa7d684f8a495aff6d37f6882a2aac8451d4e853bcdbb8abb3f69587c"
 
   url "https://github.com/erjin-zhi/lan-box/releases/download/v#{version}/LanBox-#{version}-macOS-universal.zip"
+  name "投篮"
   name "LanBox"
   desc "LAN file sharing tool with drag-and-drop and QR code browser transfer"
   homepage "https://github.com/erjin-zhi/lan-box"
