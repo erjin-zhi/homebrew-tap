@@ -1,10 +1,10 @@
-cask "lan-box" do
-  version "1.1.1"
-  sha256 "5ecf4cbfa7d684f8a495aff6d37f6882a2aac8451d4e853bcdbb8abb3f69587c"
+cask "tolan" do
+  version "1.1.2"
+  sha256 "a777400c378f46f61461be186159a9c67c58c52e369f8cf24ae56333f821b99b"
 
-  url "https://github.com/erjin-zhi/lan-box/releases/download/v#{version}/LanBox-#{version}-macOS-universal.zip"
+  url "https://github.com/erjin-zhi/lan-box/releases/download/v#{version}/ToLAN-#{version}-macOS-universal.zip"
   name "投篮"
-  name "LanBox"
+  name "ToLAN"
   desc "LAN file sharing tool with drag-and-drop and QR code browser transfer"
   homepage "https://github.com/erjin-zhi/lan-box"
 
@@ -16,11 +16,11 @@ cask "lan-box" do
   auto_updates true
   depends_on macos: :tahoe
 
-  app "LanBox.app"
+  app "ToLAN.app"
 
   postflight_steps do
     run "/usr/bin/xattr",
-        args:         ["-dr", "com.apple.quarantine", "{{appdir}}/LanBox.app"],
+        args:         ["-dr", "com.apple.quarantine", "{{appdir}}/ToLAN.app"],
         must_succeed: false,
         print_stderr: false
   end
