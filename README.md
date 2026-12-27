@@ -19,6 +19,7 @@ brew trust erjin-zhi/tap # Homebrew 7+ 需要首次信任第三方 Tap
 brew install --cask commit-bar   # 提交簿 CommitBar - 菜单栏 Git 提交统计与多仓库对比
 brew install --cask lanmeow      # 懒喵 LANMeow - 局域网代理共享
 brew install --cask lan-box      # LanBox - 局域网文件双向共享
+brew install --cask onelink      # 唤邻 OneLink - 鼠标停在屏幕边缘，点亮旁边 Mac 的屏幕
 brew install --cask remote-mate  # 远程伴侣 RemoteMate - 防休眠/虚拟屏/网络检测
 brew install --cask send-word    # 捎信 SendWord - macOS 通知与 AI 回复转发
 brew install --cask silk         # Silk - 原生 Markdown 查看与编辑器
@@ -38,6 +39,7 @@ brew install --cask erjin-zhi/tap/silk
 | `commit-bar` | 提交簿 CommitBar | 在菜单栏查看多个 Git 仓库的提交墙、趋势和分支统计 | Apple Silicon | macOS 14+ | [commit-bar](https://github.com/erjin-zhi/commit-bar) |
 | `lanmeow` | 懒喵 LANMeow | 把 Mac 上的代理分享给局域网里的手机和电脑 | Apple Silicon | macOS 27+ | [LANMeow](https://github.com/erjin-zhi/LANMeow) |
 | `lan-box` | LanBox | 局域网文件共享工具，拖放粘贴、扫码浏览器双向传输 | Universal | macOS 26+ | [lan-box](https://github.com/erjin-zhi/lan-box) |
+| `onelink` | 唤邻 OneLink | 鼠标停在屏幕边缘，点亮局域网内已配对的另一台 Mac 的屏幕 | Apple Silicon | macOS 13+ | [OneLink](https://github.com/erjin-zhi/OneLink) |
 | `remote-mate` | RemoteMate · 远程伴侣 | 一键防休眠、虚拟屏幕、网络检测，随时远程连接 Mac | Apple Silicon | macOS 14+ | [remote-mate](https://github.com/erjin-zhi/remote-mate) |
 | `send-word` | 捎信 SendWord | 把 macOS 通知与 AI Agent 回复转发到企微/飞书/钉钉 | Apple Silicon | macOS 15+ | [send-word](https://github.com/erjin-zhi/send-word) |
 | `silk` | Silk | macOS 原生 Markdown 查看与编辑器 | Apple Silicon | macOS 27+ | [silk](https://github.com/erjin-zhi/silk) |
@@ -58,6 +60,6 @@ brew uninstall --cask --zap <cask>
 
 ## 关于签名与自动更新 / Notes
 
-- `commit-bar` 使用本地签名，尚未通过 Apple 公证。安装时保留 macOS 的安全检查，首次打开可能出现系统提示。
+- `commit-bar` 和 `onelink` 使用本地签名，尚未通过 Apple 公证。安装时保留 macOS 的安全检查，首次打开可能出现系统提示。
 - `windowpick` 已通过 Apple 公证。`lanmeow`、`lan-box`、`remote-mate`、`send-word` 和 `silk` 使用本地签名，安装脚本会移除 `com.apple.quarantine` 属性。
 - 所有应用均内置 Sparkle 更新。GitHub Actions 每 6 小时检查一次已收录应用的最新 Release，自动同步版本号与 SHA-256，也支持手动触发。
