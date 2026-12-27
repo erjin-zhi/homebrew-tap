@@ -16,6 +16,7 @@ brew trust erjin-zhi/tap # Homebrew 7+ 需要首次信任第三方 Tap
 然后按需安装任意应用：
 
 ```bash
+brew install --cask commit-bar   # 提交簿 CommitBar - 菜单栏 Git 提交统计与多仓库对比
 brew install --cask lanmeow      # 懒喵 LANMeow - 局域网代理共享
 brew install --cask lan-box      # LanBox - 局域网文件双向共享
 brew install --cask remote-mate  # 远程伴侣 RemoteMate - 防休眠/虚拟屏/网络检测
@@ -34,6 +35,7 @@ brew install --cask erjin-zhi/tap/silk
 
 | Cask | 应用名称 | 简介 | 架构 | 最低系统要求 | 仓库 |
 | --- | --- | --- | --- | --- | --- |
+| `commit-bar` | 提交簿 CommitBar | 在菜单栏查看多个 Git 仓库的提交墙、趋势和分支统计 | Apple Silicon | macOS 14+ | [commit-bar](https://github.com/erjin-zhi/commit-bar) |
 | `lanmeow` | 懒喵 LANMeow | 把 Mac 上的代理分享给局域网里的手机和电脑 | Apple Silicon | macOS 27+ | [LANMeow](https://github.com/erjin-zhi/LANMeow) |
 | `lan-box` | LanBox | 局域网文件共享工具，拖放粘贴、扫码浏览器双向传输 | Universal | macOS 26+ | [lan-box](https://github.com/erjin-zhi/lan-box) |
 | `remote-mate` | RemoteMate · 远程伴侣 | 一键防休眠、虚拟屏幕、网络检测，随时远程连接 Mac | Apple Silicon | macOS 14+ | [remote-mate](https://github.com/erjin-zhi/remote-mate) |
@@ -56,5 +58,6 @@ brew uninstall --cask --zap <cask>
 
 ## 关于签名与自动更新 / Notes
 
-- **首次打开说明**：除 `windowpick` 已通过 Apple 公证外，其余应用当前采用本地 / ad-hoc 签名。对应 Cask 已在 `postflight_steps` 阶段自动移除 `com.apple.quarantine` 属性，安装后可直接打开使用。
-- **版本同步**：所有应用均内置 Sparkle 应用内更新；本仓库同时配置了 GitHub Actions（每 6 小时自动检查一次，也支持手动触发），自动同步各仓库最新 Release 的版本号与 SHA-256。
+- `commit-bar` 使用本地签名，尚未通过 Apple 公证。安装时保留 macOS 的安全检查，首次打开可能出现系统提示。
+- `windowpick` 已通过 Apple 公证。`lanmeow`、`lan-box`、`remote-mate`、`send-word` 和 `silk` 使用本地签名，安装脚本会移除 `com.apple.quarantine` 属性。
+- 所有应用均内置 Sparkle 更新。GitHub Actions 每 6 小时检查一次已收录应用的最新 Release，自动同步版本号与 SHA-256，也支持手动触发。
