@@ -38,7 +38,7 @@ brew install --cask erjin-zhi/tap/silk
 | --- | --- | --- | --- | --- | --- |
 | `commit-bar` | 提交簿 CommitBar | 在菜单栏查看多个 Git 仓库的提交墙、趋势和分支统计 | Apple Silicon | macOS 14+ | [commit-bar](https://github.com/erjin-zhi/commit-bar) |
 | `lanmeow` | 懒喵 LANMeow | 把 Mac 上的代理分享给局域网里的手机和电脑 | Apple Silicon | macOS 27+ | [LANMeow](https://github.com/erjin-zhi/LANMeow) |
-| `tolan` | 投篮 ToLAN | 把文件拖进 Mac 上的篮筐，同一局域网里的手机扫码就能收发 | Universal | macOS 26+ | [ToLAN](https://github.com/erjin-zhi/lan-box) |
+| `tolan` | 投篮 ToLAN | 把文件拖进 Mac 上的篮筐，同一局域网里的手机扫码就能收发 | Universal | macOS 26+ | [ToLAN](https://github.com/erjin-zhi/tolan) |
 | `onelink` | 唤邻 OneLink | 鼠标停在屏幕边缘，点亮局域网内已配对的另一台 Mac 的屏幕 | Apple Silicon | macOS 13+ | [OneLink](https://github.com/erjin-zhi/OneLink) |
 | `remote-mate` | RemoteMate · 远程伴侣 | 一键防休眠、虚拟屏幕、网络检测，随时远程连接 Mac | Apple Silicon | macOS 14+ | [remote-mate](https://github.com/erjin-zhi/remote-mate) |
 | `send-word` | 捎信 SendWord | 把 macOS 通知与 AI Agent 回复转发到企微/飞书/钉钉 | Apple Silicon | macOS 15+ | [send-word](https://github.com/erjin-zhi/send-word) |

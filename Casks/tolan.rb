@@ -1,12 +1,12 @@
 cask "tolan" do
-  version "1.1.2"
-  sha256 "a777400c378f46f61461be186159a9c67c58c52e369f8cf24ae56333f821b99b"
+  version "1.1.3"
+  sha256 "fe9fdab1d2a7f20dcd354d631d3e2aa4fc75ef4443ad84167e23c4e5f6b15dc7"
 
-  url "https://github.com/erjin-zhi/lan-box/releases/download/v#{version}/ToLAN-#{version}-macOS-universal.zip"
+  url "https://github.com/erjin-zhi/tolan/releases/download/v#{version}/ToLAN-#{version}-macOS-universal.zip"
   name "投篮"
   name "ToLAN"
   desc "LAN file sharing tool with drag-and-drop and QR code browser transfer"
-  homepage "https://github.com/erjin-zhi/lan-box"
+  homepage "https://github.com/erjin-zhi/tolan"
 
   livecheck do
     url :url
