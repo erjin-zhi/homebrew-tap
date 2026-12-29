@@ -1,6 +1,6 @@
 cask "commit-bar" do
-  version "1.1.1"
-  sha256 "cdd9d0585c353bb5e9f1fc1f348b48860a9ff032f2fff0dd4695dba72e165104"
+  version "1.1.2"
+  sha256 "cf17d0618e08a33548e183add6dec181dc775d66a66a6351abc753d46f0f1adf"
 
   url "https://github.com/erjin-zhi/commit-bar/releases/download/v#{version}/CommitBar-v#{version}-macOS-arm64.zip"
   name "提交簿"
