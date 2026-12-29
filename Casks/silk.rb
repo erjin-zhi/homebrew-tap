@@ -1,6 +1,6 @@
 cask "silk" do
-  version "0.3.4"
-  sha256 "d1798ef0fe4c6410ab838eff91c4359f9159efe460136f36e39113954919ff52"
+  version "0.4.0"
+  sha256 "6e448bacee49b857524b4e56194e7a957775877e729b51a9917726f1f6572e7d"
 
   url "https://github.com/erjin-zhi/silk/releases/download/v#{version}/Silk-#{version}.zip"
   name "Silk"
